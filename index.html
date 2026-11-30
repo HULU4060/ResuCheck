@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ResuCheck helps you analyse your resume, identify skill gaps and prepare for your next job opportunity.">
+    <title>ResuCheck | Smart Resume Analysis</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header class="header">
+        <nav class="navbar">
+            <a href="#home" class="logo">Resu<span>Check.</span></a>
+
+            <button id="menuToggle" class="menu-toggle" aria-label="Toggle navigation">
+                ☰
+            </button>
+
+            <div id="mainNav" class="nav-links">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#features" class="nav-link">Features</a>
+                <a href="#analyzer" class="nav-link">Resume Analyzer</a>
+                <a href="#about" class="nav-link">About</a>
+                <button id="openHistory" class="nav-history">Analysis History</button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- HERO SECTION -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <span class="hero-label">SMART RESUME ANALYSIS PLATFORM</span>
+
+                <h1>
+                    Your Resume.<br>
+                    Your Next <span>Opportunity.</span>
+                </h1>
+
+                <p>
+                    Discover how well your resume matches your dream job.
+                    Identify missing skills, improve your resume and prepare
+                    confidently for interviews.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#analyzer" class="primary-btn">Analyse My Resume →</a>
+                    <a href="#features" class="secondary-btn">Explore Features</a>
+                </div>
+
+                <div class="hero-stats">
+                    <div>
+                        <strong>100</strong>
+                        <span>Point Score</span>
+                    </div>
+                    <div>
+                        <strong>PDF + DOCX</strong>
+                        <span>File Support</span>
+                    </div>
+                    <div>
+                        <strong>9+</strong>
+                        <span>Analysis Tools</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="hero-card">
+                    <div class="hero-card-top">
+                        <span>Resume Overview</span>
+                        <span class="status-dot">● Analysis Ready</span>
+                    </div>
+
+                    <div class="hero-score">
+                        <div class="score-circle">
+                            <span>85</span>
+                            <small>/100</small>
+                        </div>
+                        <div>
+                            <h3>Strong Profile</h3>
+                            <p>Ready for improvement</p>
+                        </div>
+                    </div>
+
+                    <div class="hero-progress-item">
+                        <span>Keyword Match</span>
+                        <div class="hero-progress">
+                            <div style="width:78%"></div>
+                        </div>
+                    </div>
+
+                    <div class="hero-progress-item">
+                        <span>Formatting</span>
+                        <div class="hero-progress">
+                            <div style="width:90%"></div>
+                        </div>
+                    </div>
+
+                    <div class="hero-progress-item">
+                        <span>Skill Alignment</span>
+                        <div class="hero-progress">
+                            <div style="width:82%"></div>
+                        </div>
+                    </div>
+
+                    <div class="hero-card-footer">
+                        <span>✓ Resume insights</span>
+                        <span>✓ Skill analysis</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FEATURES SECTION -->
+        <section id="features" class="features-section">
+            <div class="section-heading">
+                <span>WHAT RESUCHECK OFFERS</span>
+                <h2>Everything Your Resume Needs</h2>
+                <p>
+                    A complete toolkit to understand, improve and prepare
+                    your resume for job applications.
+                </p>
+            </div>
+
+            <div class="features-grid">
+
+                <article class="feature-card">
+                    <div class="feature-icon">📊</div>
+                    <h3>ATS-Style Score</h3>
+                    <p>Get an indicative score based on resume formatting,
+                       keywords and skill alignment.</p>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-icon">🔎</div>
+                    <h3>Keyword Matching</h3>
+                    <p>Compare your resume with a job description and
+                       identify matched and missing keywords.</p>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-icon">🧩</div>
+                    <h3>Skill Gap Analysis</h3>
+                    <p>Identify technical and soft skills that may need
+                       improvement for your target role.</p>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-icon">✨</div>
+                    <h3>Resume Suggestions</h3>
+                    <p>Get practical, priority-based recommendations
+                       to strengthen your resume.</p>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-icon">📝</div>
+                    <h3>Professional Summary</h3>
+                    <p>Create a starting draft for a professional
+                       summary based on your resume.</p>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-icon">💼</div>
+                    <h3>Job Role Recommendations</h3>
+                    <p>Explore potential roles related to the skills
+                       detected in your resume.</p>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-icon">🎯</div>
+                    <h3>Interview Preparation</h3>
+                    <p>Practise HR, technical and behavioural questions
+                       with sample answers and tips.</p>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-icon">📄</div>
+                    <h3>PDF Analysis Report</h3>
+                    <p>Download a structured report containing your
+                       resume analysis and recommendations.</p>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-icon">✍️</div>
+                    <h3>Bullet Point Improvement</h3>
+                    <p>Improve the wording of resume bullet points
+                       to make them clearer and more professional.</p>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- ANALYZER SECTION -->
+        <section id="analyzer" class="analyzer-section">
+
+            <div class="section-heading">
+                <span>START YOUR ANALYSIS</span>
+                <h2>Let's Check Your Resume</h2>
+                <p>
+                    Upload your resume, add the target job description
+                    and discover opportunities for improvement.
+                </p>
+            </div>
+
+            <div class="analyzer-container">
+
+                <div class="upload-area">
+                    <div class="upload-icon">📁</div>
+
+                    <h3>Upload Your Resume</h3>
+
+                    <p>
+                        Select your resume in PDF or DOCX format.
+                        Maximum file size: 10 MB.
+                    </p>
+
+                    <input
+                        type="file"
+                        id="resumeFile"
+                        accept=".pdf,.docx,application/pdf,application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+                    >
+
+                    <label for="resumeFile" class="upload-button">
+                        Choose Resume
+                    </label>
+
+                    <p class="upload-note">Supported formats: PDF and DOCX</p>
+                </div>
+
+                <div class="job-description-area">
+                    <label for="jobDescription">
+                        Target Job Description
+                    </label>
+
+                    <textarea
+                        id="jobDescription"
+                        rows="9"
+                        placeholder="Paste the complete job description here. Include responsibilities, required skills and qualifications..."
+                    ></textarea>
+
+                    <button id="analyzeBtn" class="primary-btn">
+                        Analyse Resume →
+                    </button>
+
+                    <p id="uploadMessage" class="upload-message" aria-live="polite">
+                        Your analysis will appear below.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- RESULTS SECTION -->
+        <section id="resultsSection" class="results-section hidden">
+
+            <div class="section-heading">
+                <span>YOUR ANALYSIS</span>
+                <h2>Your Resume Analysis</h2>
+                <p id="resultFileName">Your resume analysis</p>
+            </div>
+
+            <div class="results-grid">
+
+                <!-- RESUME STRENGTH BREAKDOWN -->
+<article class="result-card strength-result-card">
+    <div class="result-card-heading">
+        <span class="result-icon">📊</span>
+        <h3>Resume Strength Breakdown</h3>
+    </div>
+
+    <p class="card-description">
+        A category-wise overview of your resume strengths.
+    </p>
+
+    <div class="strength-item">
+        <div class="strength-header">
+            <span>Skills</span>
+            <span id="skillsStrength">0%</span>
+        </div>
+        <div class="strength-progress">
+            <div class="strength-fill" id="skillsStrengthBar"></div>
+        </div>
+    </div>
+
+    <div class="strength-item">
+        <div class="strength-header">
+            <span>Projects & Experience</span>
+            <span id="experienceStrength">0%</span>
+        </div>
+        <div class="strength-progress">
+            <div class="strength-fill" id="experienceStrengthBar"></div>
+        </div>
+    </div>
+
+    <div class="strength-item">
+        <div class="strength-header">
+            <span>Keywords</span>
+            <span id="keywordStrength">0%</span>
+        </div>
+        <div class="strength-progress">
+            <div class="strength-fill" id="keywordStrengthBar"></div>
+        </div>
+    </div>
+
+    <div class="strength-item">
+        <div class="strength-header">
+            <span>Formatting</span>
+            <span id="formatStrength">0%</span>
+        </div>
+        <div class="strength-progress">
+            <div class="strength-fill" id="formatStrengthBar"></div>
+        </div>
+    </div>
+
+    <div class="strength-item">
+        <div class="strength-header">
+            <span>Education</span>
+            <span id="educationStrength">0%</span>
+        </div>
+        <div class="strength-progress">
+            <div class="strength-fill" id="educationStrengthBar"></div>
+        </div>
+    </div>
+</article>
+
+                <!-- ATS SCORE -->
+                <article class="result-card score-result-card">
+                    <div class="result-card-heading">
+                        <span class="result-icon">📊</span>
+                        <h3>ATS-Style Score</h3>
+                    </div>
+
+                    <div class="score-display">
+                        <span id="scoreValue">0</span>
+                        <small>/100</small>
+                    </div>
+
+                    <div class="score-track">
+                        <div id="scoreBar"></div>
+                    </div>
+
+                    <p id="scoreMessage">
+                        Your resume score will appear here.
+                    </p>
+
+                    <p class="result-disclaimer">
+                        Indicative score based on ResuCheck's
+                        analysis criteria, not an actual employer ATS score.
+                    </p>
+                </article>
+
+                <!-- KEYWORD MATCH -->
+                <article class="result-card">
+                    <div class="result-card-heading">
+                        <span class="result-icon">🔎</span>
+                        <h3>Keyword Match</h3>
+                    </div>
+
+                    <div class="result-number" id="matchValue">0%</div>
+
+                    <p id="matchSummary"></p>
+
+                    <h4>Matched Keywords</h4>
+                    <div id="matchedKeywords" class="keyword-container"></div>
+
+                    <h4>Missing Keywords</h4>
+                    <div id="missingKeywords" class="keyword-container"></div>
+                </article>
+
+                <!-- FORMATTING -->
+                <article class="result-card">
+                    <div class="result-card-heading">
+                        <span class="result-icon">📐</span>
+                        <h3>Formatting Analysis</h3>
+                    </div>
+
+                    <div class="result-number" id="formatValue">0%</div>
+
+                    <p id="formatSummary"></p>
+
+                    <ul id="formatList" class="result-list"></ul>
+                </article>
+
+                <!-- SKILL GAPS -->
+                <article class="result-card">
+                    <div class="result-card-heading">
+                        <span class="result-icon">🧩</span>
+                        <h3>Technical & Soft Skill Gaps</h3>
+                    </div>
+
+                    <h4>Technical Skills</h4>
+                    <ul id="technicalGaps" class="result-list"></ul>
+
+                    <h4>Soft Skills</h4>
+                    <ul id="softGaps" class="result-list"></ul>
+                </article>
+
+                <!-- SUGGESTIONS -->
+                <article class="result-card">
+                    <div class="result-card-heading">
+                        <span class="result-icon">✨</span>
+                        <h3>Improvement Suggestions</h3>
+                    </div>
+
+                    <p>Focus on these actions to strengthen your resume.</p>
+
+                    <ul id="suggestionsList" class="result-list"></ul>
+                </article>
+
+                <!-- PROFESSIONAL SUMMARY -->
+                <article class="result-card">
+                    <div class="result-card-heading">
+                        <span class="result-icon">📝</span>
+                        <h3>Professional Summary</h3>
+                    </div>
+
+                    <p id="summaryDraft" class="summary-draft"></p>
+
+                    <button
+                        type="button"
+                        class="copy-button"
+                        data-copy="summaryDraft"
+                    >
+                        Copy Summary
+                    </button>
+                </article>
+
+                <!-- JOB ROLES -->
+                <article class="result-card">
+                    <div class="result-card-heading">
+                        <span class="result-icon">💼</span>
+                        <h3>Recommended Job Roles</h3>
+                    </div>
+
+                    <p>Explore roles related to your detected skills.</p>
+
+                    <ul id="roleSuggestions" class="result-list"></ul>
+                </article>
+
+                <!-- INTERVIEW PREPARATION -->
+                <article class="result-card interview-result-card">
+                    <div class="result-card-heading">
+                        <span class="result-icon">🎯</span>
+                        <h3>Interview Preparation</h3>
+                    </div>
+
+                    <p>
+                        Practise these HR, technical and behavioural
+                        questions before your interview.
+                    </p>
+
+                    <ul id="interviewQuestions" class="result-list"></ul>
+                </article>
+
+                <!-- BULLET IMPROVEMENT -->
+                <article class="result-card">
+                    <div class="result-card-heading">
+                        <span class="result-icon">✍️</span>
+                        <h3>Improve a Resume Bullet</h3>
+                    </div>
+
+                    <p>
+                        Enter an existing resume bullet point
+                        to improve its wording.
+                    </p>
+
+                    <textarea
+                        id="bulletInput"
+                        rows="4"
+                        placeholder="Example: Worked on a website using HTML and CSS..."
+                    ></textarea>
+
+                    <button id="rewriteBullet" class="primary-btn">
+                        Improve Bullet
+                    </button>
+
+                    <div class="bullet-output">
+                        <h4>Improved Version</h4>
+                        <p id="bulletOutput"></p>
+                    </div>
+                </article>
+
+            </div>
+
+            <!-- RESULT ACTIONS -->
+            <div class="result-actions">
+                <button id="downloadReport" class="primary-btn">
+                    Download PDF Report ↓
+                </button>
+
+                <button id="newAnalysis" class="secondary-btn">
+                    Analyse Another Resume
+                </button>
+            </div>
+
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section id="about" class="about-section">
+
+            <div class="section-heading">
+                <span>ABOUT RESUCHECK</span>
+                <h2>Make Every Application Count</h2>
+            </div>
+
+            <div class="about-content">
+                <p>
+                    ResuCheck is a resume analysis and career preparation
+                    platform designed to help job seekers understand how
+                    their resumes align with a target job description.
+                </p>
+
+                <p>
+                    It provides structured insights into keyword matching,
+                    resume formatting, skill gaps and possible improvements,
+                    along with tools for interview preparation.
+                </p>
+
+                <p>
+                    ResuCheck uses rule-based analysis. Its results are
+                    intended as guidance and should not be treated as
+                    a guarantee of selection or an employer's actual
+                    applicant tracking system score.
+                </p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- HISTORY MODAL -->
+    <div id="historyModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="historyTitle">
+
+        <div class="modal-content">
+
+            <div class="modal-header">
+                <div>
+                    <span>YOUR SAVED RECORDS</span>
+                    <h2 id="historyTitle">Analysis History</h2>
+                </div>
+
+                <button id="closeHistory" class="close-modal" aria-label="Close">
+                    ×
+                </button>
+            </div>
+
+            <div id="historyList" class="history-list">
+                No previous analyses yet.
+            </div>
+
+            <button id="clearHistory" class="clear-history-btn">
+                Clear History
+            </button>
+
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <a href="#home" class="logo">Resu<span>Check.</span></a>
+
+        <p>Check. Improve. Get Hired.</p>
+
+        <p class="footer-copy">
+            © 2026 ResuCheck. Built to help you prepare for your next opportunity.
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
